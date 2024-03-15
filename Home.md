@@ -1,3 +1,4 @@
 Welcome to the rsllm wiki!
 
-![System Health](https://storage.googleapis.com/gaib/2/system_health_AI.png)
+The main README.md has most of the needed information in it to get started.
+
