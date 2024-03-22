@@ -1,4 +1,3 @@
-# RsLLM
 
 RsLLM (Rust LLM Stream Analyzer and Content Generator) is a powerful and versatile toolkit designed for AI-driven content creation and stream analysis on MacOS devices equipped with M1/M2/M3 ARM GPUs. It leverages the Candle framework from Huggingface to enable efficient interaction with large language models (LLMs) directly within a Rust environment, bypassing the need for external dependencies and Python servers.
 
