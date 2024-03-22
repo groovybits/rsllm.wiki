@@ -65,4 +65,4 @@ RsLLM is licensed under the MIT License. See the [LICENSE](https://github.com/gr
 
 RsLLM is developed by Chris Kennedy, who leads the development of innovative AI solutions with the MacOS Metal GPU Rust LLM Toolkit.
 
-For more information, visit the [RsLLM GitHub repository](https://github.com/groovybits/rsllm) and the [RsLLM documentation](https://docs.rs/rsllm).
+For more information, visit the [RsLLM GitHub repository](https://github.com/groovybits/rsllm) and the [RsLLM documentation](https://crates.io/crates/rsllm).
